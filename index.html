@@ -335,8 +335,6 @@ body { background: #ebe9e4; }
 #app { background: #faf9f6; max-width: 1200px; box-shadow: 0 0 45px #4534240b; }
 #inner { max-width: 820px; margin: auto; }
 .hero { padding: 22px 4% 24px; color: #fff9ee; background: radial-gradient(ellipse at 80% 110%,#d75432,transparent 55%),linear-gradient(116deg,#781423,#ac1e28 64%,#8c1522); position: relative; overflow: hidden; isolation: isolate; border-bottom: 3px solid #e0b16d; }
-.kicker { display: flex; gap: 10px; align-items: center; font-size: 11px; color: #ffe1ac; letter-spacing: 3px; }
-.kicker::before { content:''; width:24px; height:1px; background:#e4b373; }
 .hero h1,.section-head,aside h2,.page-title-block h1 { font-family: 'STSong','Songti SC','SimSun',serif; }
 .hero h1 { font-size: clamp(25px,4.6vw,36px); letter-spacing: 3px; margin: 9px 0; text-shadow: 0 3px 10px #50071044; }
 .hero p { font-size: 12px; letter-spacing: 4px; color: #ffebdd; }
@@ -568,7 +566,6 @@ body.preview {overflow:hidden}
   <main id="app">
     <section id="home" class="page active">
       <header class="hero">
-        <div class="kicker">智慧团建　 /　 思政实践</div>
         <h1>思政实践成果展示系统</h1>
         <p>奋进新时代 · 建功新征程</p>
         <svg viewBox="0 0 400 160" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor">
@@ -582,8 +579,8 @@ body.preview {overflow:hidden}
         </svg>
       </header>
       <nav>
-        <a href="#secretary"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>总书记的足迹</a>
-        <a href="#catalog"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>十三项伟大成就</a>
+        <a href="#secretary"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>总书记的思想形成与发展</a>
+        <a href="#catalog"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>十三个方面成就</a>
         <a href="#practice"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>思政实践成果</a>
       </nav>
       <div class="atlas-wrap">
@@ -1826,7 +1823,7 @@ function route() {
     place:Object.prototype.hasOwnProperty.call(places,id)&&[places[id][0],'同址作品',()=>section(places[id][1],`<div class="related">${cards(atPlace(id),id)}</div>`)],
     site:s&&[s.stops.length>1?s.title:s.name,s.group+' · '+topic(s),()=>sitePage(s,stop)],
     expand:s&&['拓展资料',s.group+' · '+s.name,()=>expandPage(s),siteLink(s,stop)],
-    secretary:['总书记的思想行程与发展','沿着总书记的足迹 · 感悟思想伟力',timeline],
+    secretary:['总书记的思想形成与发展','沿着总书记的足迹 · 感悟思想伟力',timeline],
     catalog:['新时代十三方面伟大成就','成就目录',catalog],
     detail:a&&[a.name,'新时代十三方面伟大成就',()=>achievement(a),'catalog'],
     practice:['思政实践成果汇总','实践背景 · 纪实相册 · 总结感悟',summary],
